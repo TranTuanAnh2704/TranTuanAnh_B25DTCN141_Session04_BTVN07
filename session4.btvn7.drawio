@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="Yr84V7B5NxD2CGIs51wU">
+    <mxGraphModel dx="2253" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-1" target="pqFYAAw4r8wK-I5k2Ohq-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-1" value="Start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="270" y="170" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-2" value="N" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="370" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-6" value="End" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="255" y="1030" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-34" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-15" target="pqFYAAw4r8wK-I5k2Ohq-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-35" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-15" value="i &amp;lt;= n" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="740" width="160" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="pqFYAAw4r8wK-I5k2Ohq-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="850" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="60" y="1095" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-31" target="pqFYAAw4r8wK-I5k2Ohq-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="890" />
+              <mxPoint x="360" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-31" value="Tích = Tích + 1&lt;div&gt;i = i +1&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="760" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-38" target="pqFYAAw4r8wK-I5k2Ohq-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-38" value="Tích = 1&lt;div&gt;i = 1&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="560" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-39" value="Tích" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="760" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pqFYAAw4r8wK-I5k2Ohq-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.467;entryY=0.022;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="pqFYAAw4r8wK-I5k2Ohq-2" target="pqFYAAw4r8wK-I5k2Ohq-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
